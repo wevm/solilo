@@ -43,7 +43,7 @@ jobs:
           node -e 'const version = require("./package.json").version; if (version !== process.env.RELEASE_VERSION || !/^\d+\.\d+\.\d+$/.test(version)) throw new Error("Requested version must match a stable version in package.json")'
 
       - name: Set up pnpm
-        uses: wevm/actions/vendor/pnpm/action-setup/v6@b518cf981b50a4c745a8b7335fc693f34b108a75
+        uses: wevm/actions/vendor/pnpm/action-setup/v6@e0e99cfdac7c74eadc3ee7281015c0bf0496d6ac
 
       - name: Set up Node
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
